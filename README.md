@@ -11,7 +11,7 @@ I design how a business attracts, serves, charges and follows up with its custom
 |---|---|
 | **Focus** | Growth systems for service businesses: funnels, booking and payment flows, CRM automation, AI agents |
 | **Experience** | 5+ years in retail and banking: e-commerce key account management (Canada market) and fraud prevention and cash management in corporate banking. Independent consultant since 2026 |
-| **Education** | Business engineering (anabin H+) · Master's in Digital Marketing, in progress (UNITEC) |
+| **Education** | Business engineering (anabin H+) · Master's in Digital Marketing, 100% of credits completed, final GPA 9.60/10 (UNITEC) |
 | **Languages** | Spanish (native) · English (professional) · German (learning) |
 | **Markets** | Mexico, El Salvador, international clients |
 
