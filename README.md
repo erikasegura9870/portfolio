@@ -22,7 +22,7 @@ I design how a business attracts, serves, charges and follows up with its custom
 | **01** | [Self-serve business diagnostic](cases/01-meridian-nine-diagnostic/) · Meridian Nine | Qualifies B2B leads automatically and brings them to a paid consultation with context | Funnel design, scoring model, serverless backend, CRM data model, privacy compliance, hosting migration |
 | **02** | [Booking platform](cases/02-saenz-tours-booking/) · Saenz Tours | Replaced scattered chat bookings with one booking flow and a customer database | Client delivery end to end: discovery, booking UX, database, admin panel, deployment |
 | **03** | [Quiz funnel with paid upsell](cases/03-wellness-funnel/) · Meridianine | Turned visitors into segmented leads and a first low-ticket purchase | B2C funnel strategy, segmentation, CRM automation, lead magnet, sales page |
-| **04** | [Web app for language learners](cases/04-german-study-app/) · German study app | Turned course material into a game-style practice app, shared with classmates | Product design, UX, web app, free demo with gated access, onboarding |
+| **04** | [Paid web app for language learners](cases/04-german-study-app/) · German study app | Turned course material into a game-style practice app, shared with classmates on a monthly subscription | Product design, UX, web app, free demo, recurring payments, gated access, onboarding |
 
 ## Approach
 
